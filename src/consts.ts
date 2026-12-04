@@ -12,15 +12,15 @@ export const IntroTextContentOne =
     "Intelligent Data Solution for Disaster Risk Reduction (IDS-DRR) is an open-source platform that helps state-level and district-level Disaster Management Authorities to make timely data-driven decisions, prioritise expenditure of public funds and conduct public procurement in a manner that strengthens long-term disaster risk reduction and protects the most vulnerable people from the adverse effects of extreme weather events and climate change. ";
 export const IntroTextContentTwo =
     "In this platform, we bring together diverse high-value datasets from satellite, environmental, social, economic, demographic, infrastructure, loss & damages to data regarding government response to derive timely insights. ";
-export const IntroTextContentThree =
-    "This 4-year project led by CivicDataLab & Open Contracting Partnership is planned to improve disaster risk reduction processes & practices in the state of Assam. It is supported by The Rockefeller Foundation.";
-
+    
 export const CollaboratingPartnerTextOne =
     "The Assam State Disaster Management Authority was notified in the year 2007 with the adoption of the Disaster Management Act in the year 2006. Honourable Chief Minister, Assam is its Chairperson and Honorable Minister Revenue and Disaster Management is its Vice Chairperson. To execute the mandate of the Authority the State Executive Committee with the Chief Secretary, Assam as its Chairperson has also been notified as per provision of the Disaster Management Act. The ASDMA Secretariat with officers, consultants and employees, for carrying out the functions of the State Authority, became fully functional in the year 2010. ASDMA has also notified the District Disaster Management Authority in all the 33 districts of Assam and placed officers for carrying out disaster management activities at the district.";
 
 export const CollaboratingPartnerHPText =
     "The HP SDMA has been constituted under the chairmanship of Chief  Minister of Himachal Pradesh. Revenue Minister has been nominated as  member. Chief Secretary is the Chief Executive Officer of the SDMA. ACS  cum FC (Revenue), Principal Secretary (Home), Principal Secretary (PWD/I  & PH), Principal Secretary (Health) and Director General of Police  have also been notified as member. Additional Chief Secretary (Revenue)  is the Member Secretary of the Authority.";
 
+export const CollaboratingPartnerOSDMAText =
+    "The Odisha State Disaster Management Authority (OSDMA) and CivicDataLab (CDL) have signed a multi-year Memorandum of Understanding (MoU) to build a robust Digital Public Infrastructure (DPI) for Disaster Risk Reduction (DRR) across all 30 districts of Odisha By unifying high-value datasets across environmental, infrastructural, social, and economic indicators, this collaboration aims to empower state and district decision-makers to conduct timely, evidence-based planning, prioritize public expenditure, and transition from post-disaster response toward anticipatory, data-backed action."
 export const TheRockefellerFoundationTextOne =
     "The Rockefeller Foundation is a pioneering philanthropy built on collaborative partnerships at the frontiers of science, technology, and innovation that enable individuals, families, and communities to flourish. We make big bets to promote the well-being of humanity. Today, we are focused on advancing human opportunity and reversing the climate crisis by transforming systems in food, health, energy, and finance. ";
 export const TheRockefellerFoundationTextTwo =
