@@ -1,5 +1,6 @@
 name: Auto-merge
-on: pull_request_target
+# Public repositories block pull_request_target unless an Actions policy allows it.
+on: pull_request
 permissions:
   actions: write
   contents: write
