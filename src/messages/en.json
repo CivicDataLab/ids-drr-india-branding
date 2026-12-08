@@ -49,10 +49,6 @@
       "cumulativeFiscalYearUntil": "Cumulative for the financial year till {date}",
       "cumulativeUntil": "Cumulative till {date}"
     },
-    "about": {
-      "overallRisk": "Overall Flood Risk",
-      "calculation": "Overall Flood Risk is calculated using:"
-    },
     "actions": {
       "download": {
         "error": "Error Downloading Report. {error}"
