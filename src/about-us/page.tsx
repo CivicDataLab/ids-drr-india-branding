@@ -1,11 +1,4 @@
-import {
-    About,
-    CollaboratingPartner,
-    Introduction,
-    PastCollaborators,
-    SupportedBy,
-    TheTeam,
-} from "./components";
+import { About, CollaboratingPartner, Introduction, PastCollaborators, SupportedBy, TheTeam } from "./components";
 
 export function AboutPage() {
     return (

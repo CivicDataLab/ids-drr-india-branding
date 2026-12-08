@@ -7,13 +7,7 @@ import linkedinIcon from "../../assets/icons/linkedin.svg";
 import webIcon from "../../assets/icons/web.svg";
 import xIcon from "../../assets/icons/x.svg";
 import cdlLogo from "../../assets/partners/cdl_logo.svg";
-import ocpLogo from "../../assets/partners/OpenContracting.png";
-import {
-    CDLPartnershipTextOne,
-    CDLPartnershipTextThree,
-    CDLPartnershipTextTwo,
-    OpenContractingPartnershipTextOne,
-} from "../../consts";
+import { CDLPartnershipTextOne, CDLPartnershipTextThree, CDLPartnershipTextTwo } from "../../consts";
 import { handleRedirect } from "../../utils";
 
 export function TheTeam() {
@@ -123,7 +117,6 @@ export function TheTeam() {
                         </div>
                     </div>
                 </div>
-
             </div>
         </section>
     );
