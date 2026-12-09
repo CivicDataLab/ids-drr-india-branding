@@ -121,13 +121,13 @@ export const config: DeploymentConfig = {
             name: "Odisha",
             slug: "odisha",
             icon: odishaIcon,
-            status: "active",
+            status: "inactive",
             modules: [
                 {
                     name: "Flood",
                     slug: "flood",
                     icon: cloudRainIcon,
-                    status: "active",
+                    status: "inactive",
                     withSubDistrictSupport: true,
                     description:
                         "Comprehensive flood hazard analysis with historical data and current risk assessment",
@@ -143,7 +143,7 @@ export const config: DeploymentConfig = {
                     name: "Heat",
                     slug: "heat",
                     icon: sunIcon,
-                    status: "active",
+                    status: "inactive",
                     withSubDistrictSupport: false,
                     description: "Heatwave intensity and duration analysis with temperature data",
                     rootIndicatorSlug: "heat-risk-score",
