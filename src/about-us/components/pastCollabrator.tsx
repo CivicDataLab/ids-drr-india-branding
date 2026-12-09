@@ -7,9 +7,7 @@ import linkedinIcon from "../../assets/icons/linkedin.svg";
 import webIcon from "../../assets/icons/web.svg";
 import xIcon from "../../assets/icons/x.svg";
 import ocpLogo from "../../assets/partners/OpenContracting.png";
-import {
-    OpenContractingPartnershipTextOne,
-} from "../../consts";
+import { OpenContractingPartnershipTextOne } from "../../consts";
 import { handleRedirect } from "../../utils";
 
 export function PastCollaborators() {
