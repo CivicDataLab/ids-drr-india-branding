@@ -7,13 +7,7 @@ export function PartnerLogos() {
     return (
         <div className="flex flex-row items-center gap-3 md:gap-5">
             <Image src={cdlLogo} width={64} height={64} alt="CivicDataLab Logo" className="object-contain" />
-            <Image
-                src={osdmaLogo}
-                width={64}
-                height={64}
-                alt="OSDMA Logo"
-                className="rounded-full object-cover"
-            />
+            <Image src={osdmaLogo} width={64} height={64} alt="OSDMA Logo" className="rounded-full object-cover" />
         </div>
     );
 }
