@@ -8,9 +8,9 @@ import webIcon from "../../assets/icons/web.svg";
 import xIcon from "../../assets/icons/x.svg";
 import asdmaLogo from "../../assets/partners/ASDMA.png";
 import hpsdmaLogo from "../../assets/partners/hp.png";
+import OSDMA_logo from "../../assets/partners/OSDMA_logo.jpg";
 import { CollaboratingPartnerHPText, CollaboratingPartnerOSDMAText, CollaboratingPartnerTextOne } from "../../consts";
 import { handleRedirect } from "../../utils";
-import OSDMA_logo from "../../assets/partners/OSDMA_logo.jpg";
 
 export function CollaboratingPartner() {
     const [showMore, setShowMore] = useState(false);

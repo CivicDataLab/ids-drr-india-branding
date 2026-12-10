@@ -1,7 +1,6 @@
 import Image from "next/image";
 
 import cdlLogo from "../assets/partners/cdlofficiallogo.png";
-import ocpLogo from "../assets/partners/ocp.png";
 
 export function PartnerLogos() {
     return (

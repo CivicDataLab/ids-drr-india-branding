@@ -2,9 +2,9 @@ import Image from "next/image";
 import { Text } from "opub-ui";
 import asdmaLogo from "../assets/partners/ASDMA3.svg";
 import hpsdmaLogo from "../assets/partners/hp.png";
+import OSDMA_logo from "../assets/partners/OSDMA_logo.jpg";
 import pjmcLogo from "../assets/partners/PJMc.png";
 import rockefellerLogo from "../assets/partners/Rockefeller.png";
-import OSDMA_logo from "../assets/partners/OSDMA_logo.jpg";
 
 export function Partners() {
     return (
