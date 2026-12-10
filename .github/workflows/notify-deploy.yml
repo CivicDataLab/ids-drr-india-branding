@@ -1,9 +1,10 @@
 name: Notify deploy
-# Tells the frontend repo to rebuild and redeploy with this revision:
-# push to staging -> branding-updated (preview); push to main -> branding-released
-# (production, waits for approval there).
+# Starts the frontend deploy on the matching branch with this revision:
+# push to staging -> frontend deploy.yml on staging (preview);
+# push to main -> frontend deploy.yml on main (production, waits for approval there).
+# workflow_dispatch runs the frontend's workflow from that branch, not its default branch.
 # Forks: set repo variable DEPLOY_REPO (repo name, same owner) to enable, and
-# secret DEPLOY_DISPATCH_PAT (contents:write on that repo).
+# secret DEPLOY_DISPATCH_PAT (actions:write on that repo).
 on:
   push:
     branches: [staging, main]
@@ -13,7 +14,9 @@ jobs:
     if: vars.DEPLOY_REPO != ''
     runs-on: ubuntu-latest
     steps:
-      - run: gh api "repos/${{ github.repository_owner }}/${{ vars.DEPLOY_REPO }}/dispatches" -f event_type="$EVENT"
+      - run: gh workflow run deploy.yml -R "$OWNER/$DEPLOY_REPO" --ref "$BRANCH"
         env:
           GH_TOKEN: ${{ secrets.DEPLOY_DISPATCH_PAT }}
-          EVENT: ${{ github.ref_name == 'main' && 'branding-released' || 'branding-updated' }}
+          OWNER: ${{ github.repository_owner }}
+          DEPLOY_REPO: ${{ vars.DEPLOY_REPO }}
+          BRANCH: ${{ github.ref_name }}
