@@ -9,23 +9,23 @@ import rockefellerLogo from "../assets/partners/Rockefeller.png";
 export function Partners() {
     return (
         <section
-            className="flex h-full w-full bg-baseGreenSolid5  px-5 py-6 lg:px-6  lg:py-20"
+            className="flex h-full w-full min-w-0 max-w-full bg-baseGreenSolid5 px-5 py-6 lg:px-6 lg:py-20"
             aria-labelledby="partners section"
         >
-            <div className="container flex w-full  flex-wrap gap-8 lg:gap-24">
-                <div className="flex flex-col  gap-9">
-                    <Text className=" text-basePureBlack" variant="headingXl">
+            <div className="container flex w-full min-w-0 max-w-full flex-wrap gap-8 lg:flex-nowrap lg:gap-24">
+                <div className="flex w-full min-w-0 max-w-full flex-col gap-9 lg:w-auto">
+                    <Text className="block max-w-full whitespace-normal text-basePureBlack" variant="headingXl">
                         Supported by
                     </Text>
-                    <div className="flex flex-row items-center gap-12">
-                        <div className="flex flex-col gap-4 text-center">
+                    <div className="flex w-full min-w-0 flex-row flex-wrap items-center gap-6 lg:w-auto lg:flex-nowrap lg:gap-12">
+                        <div className="flex w-full min-w-0 max-w-[220px] flex-col gap-4 text-center lg:w-auto">
                             <div className="flex h-40 flex-col items-start justify-center self-stretch rounded-2 bg-surfaceDefault p-4">
                                 <Image
                                     src={rockefellerLogo}
                                     width={193}
                                     height={66}
                                     alt="Rockefeller Logo"
-                                    className="h-auto w-full object-contain"
+                                    className="h-auto w-full min-w-0 max-w-full object-contain"
                                     style={{
                                         width: "193",
                                         height: "66",
@@ -39,14 +39,14 @@ export function Partners() {
                                 </Text>
                             </div>
                         </div>
-                        <div className=" flex flex-col gap-4 text-center">
+                        <div className="flex w-full min-w-0 max-w-[220px] flex-col gap-4 text-center lg:w-auto">
                             <div className="flex h-40 flex-col items-start justify-center self-stretch rounded-2 bg-surfaceDefault p-4">
                                 <Image
                                     src={pjmcLogo}
                                     width={194}
                                     height={72}
                                     alt="PJMF Logo"
-                                    className="h-auto w-full object-contain"
+                                    className="h-auto w-full min-w-0 max-w-full object-contain"
                                     style={{
                                         width: "194",
                                         height: "72",
@@ -61,19 +61,19 @@ export function Partners() {
                         </div>
                     </div>
                 </div>
-                <div className="flex flex-col gap-9">
-                    <Text className=" text-basePureBlack" variant="headingXl">
+                <div className="flex w-full min-w-0 max-w-full flex-col gap-9 lg:w-auto">
+                    <Text className="block max-w-full whitespace-normal text-basePureBlack" variant="headingXl">
                         In Collaboration with{" "}
                     </Text>
-                    <div className="flex flex-row items-center gap-12 ">
-                        <div className="flex flex-col gap-4 text-center">
+                    <div className="flex w-full min-w-0 flex-row flex-wrap items-center gap-6 lg:w-auto lg:flex-nowrap lg:gap-12">
+                        <div className="flex w-full min-w-0 max-w-[220px] flex-col gap-4 text-center lg:w-auto">
                             <div className="flex h-40 flex-col items-center justify-center self-stretch rounded-2 bg-surfaceDefault p-4">
                                 <Image
                                     src={asdmaLogo}
                                     width={192}
                                     height={72}
                                     alt="ASDMA Logo"
-                                    className="h-auto w-full object-contain"
+                                    className="h-auto w-full min-w-0 max-w-full object-contain"
                                     style={{
                                         width: "192",
                                         height: "72",
@@ -88,14 +88,14 @@ export function Partners() {
                             </div>
                         </div>
 
-                        <div className=" flex flex-col gap-4 text-center">
+                        <div className="flex w-full min-w-0 max-w-[220px] flex-col gap-4 text-center lg:w-auto">
                             <div className="flex h-40 flex-col items-center justify-center self-stretch rounded-2 bg-surfaceDefault p-4">
                                 <Image
                                     src={hpsdmaLogo}
                                     width={192}
                                     height={72}
                                     alt="HPSDMA Logo"
-                                    className="h-auto w-full object-contain"
+                                    className="h-auto w-full min-w-0 max-w-full object-contain"
                                     style={{
                                         width: "80%",
                                         height: "auto",
@@ -108,14 +108,14 @@ export function Partners() {
                                 </Text>
                             </div>
                         </div>
-                        <div className=" flex flex-col gap-4 text-center">
+                        <div className="flex w-full min-w-0 max-w-[220px] flex-col gap-4 text-center lg:w-auto">
                             <div className="flex h-40 flex-col items-center justify-center self-stretch rounded-2 bg-surfaceDefault p-4">
                                 <Image
                                     src={OSDMA_logo}
                                     width={192}
                                     height={72}
                                     alt="HPSDMA Logo"
-                                    className="h-auto w-full object-contain"
+                                    className="h-auto w-full min-w-0 max-w-full object-contain"
                                     style={{
                                         width: "80%",
                                         height: "auto",
